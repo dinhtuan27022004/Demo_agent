@@ -1,0 +1,258 @@
+[
+  {
+    "session_id": "demo_session",
+    "agent_id": "085491a9-10ee-4729-89d0-e8e59e068ed3",
+    "team_id": null,
+    "user_id": "user_demo",
+    "workflow_id": null,
+    "session_data": {
+      "session_state": {},
+      "session_metrics": {
+        "input_tokens": 802,
+        "output_tokens": 576,
+        "total_tokens": 1378,
+        "cost": null,
+        "audio_input_tokens": 0,
+        "audio_output_tokens": 0,
+        "audio_total_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "reasoning_tokens": 0,
+        "timer": null,
+        "time_to_first_token": null,
+        "duration": 15.718766469000002,
+        "provider_metrics": null,
+        "additional_metrics": null
+      }
+    },
+    "metadata": null,
+    "agent_data": {
+      "agent_id": "085491a9-10ee-4729-89d0-e8e59e068ed3",
+      "model": {
+        "id": "gpt-4o-mini",
+        "name": "OpenAIChat",
+        "provider": "OpenAI"
+      }
+    },
+    "runs": [
+      {
+        "run_id": "80562e86-ed55-480c-939f-52abf62090e4",
+        "agent_id": "085491a9-10ee-4729-89d0-e8e59e068ed3",
+        "session_id": "demo_session",
+        "user_id": "user_demo",
+        "content": "Ch\u00e0o b\u1ea1n! T\u00f4i l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, bao g\u1ed3m:\n\n1. **Gi\u1ea3i \u0111\u00e1p c\u00e2u h\u1ecfi**: T\u00f4i c\u00f3 th\u1ec3 cung c\u1ea5p th\u00f4ng tin, gi\u1ea3i th\u00edch kh\u00e1i ni\u1ec7m, ho\u1eb7c tr\u1ea3 l\u1eddi c\u00e1c c\u00e2u h\u1ecfi c\u1ee5 th\u1ec3 m\u00e0 b\u1ea1n c\u00f3.\n\n2. **T\u00ednh to\u00e1n**: T\u00f4i c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p to\u00e1n \u0111\u01a1n gi\u1ea3n, t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n, v\u00e0 gi\u00fap b\u1ea1n trong c\u00e1c b\u00e0i to\u00e1n to\u00e1n h\u1ecdc.\n\n3. **H\u1ed7 tr\u1ee3 l\u1eadp k\u1ebf ho\u1ea1ch**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n l\u00ean k\u1ebf ho\u1ea1ch cho c\u00e1c ho\u1ea1t \u0111\u1ed9ng, s\u1ef1 ki\u1ec7n, ho\u1eb7c \u0111\u01a1n gi\u1ea3n ch\u1ec9 l\u00e0 qu\u1ea3n l\u00fd th\u1eddi gian.\n\n4. **\u0110\u01b0a ra g\u1ee3i \u00fd**: T\u00f4i c\u00f3 th\u1ec3 g\u1ee3i \u00fd s\u00e1ch, phim, ho\u1eb7c c\u00e1c ho\u1ea1t \u0111\u1ed9ng d\u1ef1a tr\u00ean s\u1edf th\u00edch c\u1ee7a b\u1ea1n.\n\nN\u1ebfu b\u1ea1n c\u00f3 y\u00eau c\u1ea7u c\u1ee5 th\u1ec3 n\u00e0o, h\u00e3y cho t\u00f4i bi\u1ebft \u0111\u1ec3 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n t\u1ed1t h\u01a1n!",
+        "content_type": "str",
+        "model_provider_data": {
+          "id": "chatcmpl-D57FrhIEdOc61yDYXpWamdZuKhQXz",
+          "system_fingerprint": "fp_1590f93f9d"
+        },
+        "model": "gpt-4o-mini",
+        "model_provider": "OpenAI",
+        "session_state": {},
+        "created_at": 1770111896,
+        "status": "COMPLETED",
+        "metrics": {
+          "input_tokens": 197,
+          "output_tokens": 195,
+          "total_tokens": 392,
+          "time_to_first_token": 0.0069868620003035176,
+          "duration": 5.417461816000468
+        },
+        "events": [],
+        "messages": [
+          {
+            "id": "34b4d5bb-83e7-4789-9925-54ef6f1f24b3",
+            "content": "- B\u1ea1n l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 h\u1eefu \u00edch.\n- Khi c\u1ea7n t\u00ednh to\u00e1n, h\u00e3y S\u1eec D\u1ee4NG TOOL thay v\u00ec t\u1ef1 t\u00ednh.\n- Lu\u00f4n gi\u1ea3i th\u00edch r\u00f5 r\u00e0ng c\u00e1ch b\u1ea1n s\u1eed d\u1ee5ng tool.\n- Tr\u1ea3 l\u1eddi b\u1eb1ng ti\u1ebfng Vi\u1ec7t tr\u1eeb khi \u0111\u01b0\u1ee3c y\u00eau c\u1ea7u kh\u00e1c.\n<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1770111898
+          },
+          {
+            "id": "766ac6c3-c779-4695-8bb1-1c842693c67c",
+            "content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1770111898
+          },
+          {
+            "id": "0ad9024e-1ace-433b-89d6-324a91720ce1",
+            "content": "Ch\u00e0o b\u1ea1n! T\u00f4i l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, bao g\u1ed3m:\n\n1. **Gi\u1ea3i \u0111\u00e1p c\u00e2u h\u1ecfi**: T\u00f4i c\u00f3 th\u1ec3 cung c\u1ea5p th\u00f4ng tin, gi\u1ea3i th\u00edch kh\u00e1i ni\u1ec7m, ho\u1eb7c tr\u1ea3 l\u1eddi c\u00e1c c\u00e2u h\u1ecfi c\u1ee5 th\u1ec3 m\u00e0 b\u1ea1n c\u00f3.\n\n2. **T\u00ednh to\u00e1n**: T\u00f4i c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p to\u00e1n \u0111\u01a1n gi\u1ea3n, t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n, v\u00e0 gi\u00fap b\u1ea1n trong c\u00e1c b\u00e0i to\u00e1n to\u00e1n h\u1ecdc.\n\n3. **H\u1ed7 tr\u1ee3 l\u1eadp k\u1ebf ho\u1ea1ch**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n l\u00ean k\u1ebf ho\u1ea1ch cho c\u00e1c ho\u1ea1t \u0111\u1ed9ng, s\u1ef1 ki\u1ec7n, ho\u1eb7c \u0111\u01a1n gi\u1ea3n ch\u1ec9 l\u00e0 qu\u1ea3n l\u00fd th\u1eddi gian.\n\n4. **\u0110\u01b0a ra g\u1ee3i \u00fd**: T\u00f4i c\u00f3 th\u1ec3 g\u1ee3i \u00fd s\u00e1ch, phim, ho\u1eb7c c\u00e1c ho\u1ea1t \u0111\u1ed9ng d\u1ef1a tr\u00ean s\u1edf th\u00edch c\u1ee7a b\u1ea1n.\n\nN\u1ebfu b\u1ea1n c\u00f3 y\u00eau c\u1ea7u c\u1ee5 th\u1ec3 n\u00e0o, h\u00e3y cho t\u00f4i bi\u1ebft \u0111\u1ec3 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n t\u1ed1t h\u01a1n!",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "provider_data": {
+              "id": "chatcmpl-D57FrhIEdOc61yDYXpWamdZuKhQXz",
+              "system_fingerprint": "fp_1590f93f9d"
+            },
+            "metrics": {
+              "input_tokens": 197,
+              "output_tokens": 195,
+              "total_tokens": 392
+            },
+            "created_at": 1770111898
+          }
+        ],
+        "input": {
+          "input_content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec"
+        }
+      },
+      {
+        "run_id": "6affe4eb-9c6f-4b1b-90dc-ef2fbeab33e8",
+        "agent_id": "2d0814e2-430b-45c2-8f8d-9c256e52f1e4",
+        "session_id": "demo_session",
+        "user_id": "user_demo",
+        "content": "Ch\u00e0o b\u1ea1n! T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, bao g\u1ed3m:\n\n1. **Cung c\u1ea5p th\u00f4ng tin**: T\u00f4i c\u00f3 th\u1ec3 gi\u1ea3i \u0111\u00e1p c\u00e1c c\u00e2u h\u1ecfi v\u1ec1 nhi\u1ec1u l\u0129nh v\u1ef1c nh\u01b0 khoa h\u1ecdc, c\u00f4ng ngh\u1ec7, l\u1ecbch s\u1eed, v\u0103n h\u00f3a, v.v.\n\n2. **Th\u1ef1c hi\u1ec7n ph\u00e9p to\u00e1n**: T\u00f4i c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p t\u00ednh s\u01a1 c\u1ea5p nh\u01b0 c\u1ed9ng, tr\u1eeb, nh\u00e2n, chia, v\u00e0 t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n.\n\n3. **H\u1ed7 tr\u1ee3 l\u1eadp k\u1ebf ho\u1ea1ch**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n l\u00ean k\u1ebf ho\u1ea1ch cho s\u1ef1 ki\u1ec7n, ho\u1ea1t \u0111\u1ed9ng hay qu\u1ea3n l\u00fd th\u1eddi gian hi\u1ec7u qu\u1ea3.\n\n4. **T\u1ea1o n\u1ed9i dung**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n vi\u1ebft n\u1ed9i dung, g\u1ed3m c\u1ea3 b\u00e0i vi\u1ebft, th\u01b0 t\u1eeb, v\u00e0 c\u00e1c lo\u1ea1i t\u00e0i li\u1ec7u kh\u00e1c.\n\n5. **\u0110\u01b0a ra g\u1ee3i \u00fd**: T\u00f4i c\u00f3 th\u1ec3 g\u1ee3i \u00fd s\u00e1ch, phim, ho\u1eb7c c\u00e1c ho\u1ea1t \u0111\u1ed9ng gi\u1ea3i tr\u00ed d\u1ef1a tr\u00ean s\u1edf th\u00edch c\u1ee7a b\u1ea1n.\n\nN\u1ebfu c\u00f3 \u0111i\u1ec1u g\u00ec b\u1ea1n c\u1ea7n gi\u00fap \u0111\u1ee1, h\u00e3y cho t\u00f4i bi\u1ebft!",
+        "content_type": "str",
+        "model_provider_data": {
+          "id": "chatcmpl-D57HOKjbKizcAebxQ8wqM4gzbaJGn",
+          "system_fingerprint": "fp_1590f93f9d"
+        },
+        "model": "gpt-4o-mini",
+        "model_provider": "OpenAI",
+        "session_state": {},
+        "created_at": 1770111991,
+        "status": "COMPLETED",
+        "metrics": {
+          "input_tokens": 408,
+          "output_tokens": 213,
+          "total_tokens": 621,
+          "time_to_first_token": 0.010135055999853648,
+          "duration": 5.231656742000268
+        },
+        "events": [],
+        "messages": [
+          {
+            "id": "461fa5d0-a2a0-4212-9f87-b141f44f1bdc",
+            "content": "- B\u1ea1n l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 h\u1eefu \u00edch.\n- Khi c\u1ea7n t\u00ednh to\u00e1n, h\u00e3y S\u1eec D\u1ee4NG TOOL thay v\u00ec t\u1ef1 t\u00ednh.\n- Lu\u00f4n gi\u1ea3i th\u00edch r\u00f5 r\u00e0ng c\u00e1ch b\u1ea1n s\u1eed d\u1ee5ng tool.\n- Tr\u1ea3 l\u1eddi b\u1eb1ng ti\u1ebfng Vi\u1ec7t tr\u1eeb khi \u0111\u01b0\u1ee3c y\u00eau c\u1ea7u kh\u00e1c.\n<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1770111993
+          },
+          {
+            "id": "766ac6c3-c779-4695-8bb1-1c842693c67c",
+            "content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1770111898
+          },
+          {
+            "id": "0ad9024e-1ace-433b-89d6-324a91720ce1",
+            "content": "Ch\u00e0o b\u1ea1n! T\u00f4i l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, bao g\u1ed3m:\n\n1. **Gi\u1ea3i \u0111\u00e1p c\u00e2u h\u1ecfi**: T\u00f4i c\u00f3 th\u1ec3 cung c\u1ea5p th\u00f4ng tin, gi\u1ea3i th\u00edch kh\u00e1i ni\u1ec7m, ho\u1eb7c tr\u1ea3 l\u1eddi c\u00e1c c\u00e2u h\u1ecfi c\u1ee5 th\u1ec3 m\u00e0 b\u1ea1n c\u00f3.\n\n2. **T\u00ednh to\u00e1n**: T\u00f4i c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p to\u00e1n \u0111\u01a1n gi\u1ea3n, t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n, v\u00e0 gi\u00fap b\u1ea1n trong c\u00e1c b\u00e0i to\u00e1n to\u00e1n h\u1ecdc.\n\n3. **H\u1ed7 tr\u1ee3 l\u1eadp k\u1ebf ho\u1ea1ch**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n l\u00ean k\u1ebf ho\u1ea1ch cho c\u00e1c ho\u1ea1t \u0111\u1ed9ng, s\u1ef1 ki\u1ec7n, ho\u1eb7c \u0111\u01a1n gi\u1ea3n ch\u1ec9 l\u00e0 qu\u1ea3n l\u00fd th\u1eddi gian.\n\n4. **\u0110\u01b0a ra g\u1ee3i \u00fd**: T\u00f4i c\u00f3 th\u1ec3 g\u1ee3i \u00fd s\u00e1ch, phim, ho\u1eb7c c\u00e1c ho\u1ea1t \u0111\u1ed9ng d\u1ef1a tr\u00ean s\u1edf th\u00edch c\u1ee7a b\u1ea1n.\n\nN\u1ebfu b\u1ea1n c\u00f3 y\u00eau c\u1ea7u c\u1ee5 th\u1ec3 n\u00e0o, h\u00e3y cho t\u00f4i bi\u1ebft \u0111\u1ec3 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n t\u1ed1t h\u01a1n!",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "provider_data": {
+              "id": "chatcmpl-D57FrhIEdOc61yDYXpWamdZuKhQXz",
+              "system_fingerprint": "fp_1590f93f9d"
+            },
+            "metrics": {
+              "input_tokens": 197,
+              "output_tokens": 195,
+              "total_tokens": 392
+            },
+            "created_at": 1770111898
+          },
+          {
+            "id": "6d025b2c-76c4-41dd-9853-4aad75ae9ddb",
+            "content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1770111993
+          },
+          {
+            "id": "708128ca-23c6-48eb-8899-9573ce16032d",
+            "content": "Ch\u00e0o b\u1ea1n! T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, bao g\u1ed3m:\n\n1. **Cung c\u1ea5p th\u00f4ng tin**: T\u00f4i c\u00f3 th\u1ec3 gi\u1ea3i \u0111\u00e1p c\u00e1c c\u00e2u h\u1ecfi v\u1ec1 nhi\u1ec1u l\u0129nh v\u1ef1c nh\u01b0 khoa h\u1ecdc, c\u00f4ng ngh\u1ec7, l\u1ecbch s\u1eed, v\u0103n h\u00f3a, v.v.\n\n2. **Th\u1ef1c hi\u1ec7n ph\u00e9p to\u00e1n**: T\u00f4i c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p t\u00ednh s\u01a1 c\u1ea5p nh\u01b0 c\u1ed9ng, tr\u1eeb, nh\u00e2n, chia, v\u00e0 t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n.\n\n3. **H\u1ed7 tr\u1ee3 l\u1eadp k\u1ebf ho\u1ea1ch**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n l\u00ean k\u1ebf ho\u1ea1ch cho s\u1ef1 ki\u1ec7n, ho\u1ea1t \u0111\u1ed9ng hay qu\u1ea3n l\u00fd th\u1eddi gian hi\u1ec7u qu\u1ea3.\n\n4. **T\u1ea1o n\u1ed9i dung**: T\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n vi\u1ebft n\u1ed9i dung, g\u1ed3m c\u1ea3 b\u00e0i vi\u1ebft, th\u01b0 t\u1eeb, v\u00e0 c\u00e1c lo\u1ea1i t\u00e0i li\u1ec7u kh\u00e1c.\n\n5. **\u0110\u01b0a ra g\u1ee3i \u00fd**: T\u00f4i c\u00f3 th\u1ec3 g\u1ee3i \u00fd s\u00e1ch, phim, ho\u1eb7c c\u00e1c ho\u1ea1t \u0111\u1ed9ng gi\u1ea3i tr\u00ed d\u1ef1a tr\u00ean s\u1edf th\u00edch c\u1ee7a b\u1ea1n.\n\nN\u1ebfu c\u00f3 \u0111i\u1ec1u g\u00ec b\u1ea1n c\u1ea7n gi\u00fap \u0111\u1ee1, h\u00e3y cho t\u00f4i bi\u1ebft!",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "provider_data": {
+              "id": "chatcmpl-D57HOKjbKizcAebxQ8wqM4gzbaJGn",
+              "system_fingerprint": "fp_1590f93f9d"
+            },
+            "metrics": {
+              "input_tokens": 408,
+              "output_tokens": 213,
+              "total_tokens": 621
+            },
+            "created_at": 1770111993
+          }
+        ],
+        "input": {
+          "input_content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec"
+        }
+      },
+      {
+        "run_id": "e06e23e6-58cf-4944-9920-9b96c19b3836",
+        "agent_id": "54d461b3-1bf0-4a79-ba55-3c8a3370b8b8",
+        "session_id": "demo_session",
+        "user_id": "user_demo",
+        "content": "Xin ch\u00e0o! T\u00f4i l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI v\u00e0 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, ch\u1eb3ng h\u1ea1n nh\u01b0:\n\n1. **T\u00ednh to\u00e1n**: Th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p to\u00e1n s\u1ed1 h\u1ecdc \u0111\u01a1n gi\u1ea3n ho\u1eb7c t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n.\n2. **Cung c\u1ea5p th\u00f4ng tin**: Tr\u1ea3 l\u1eddi c\u00e1c c\u00e2u h\u1ecfi v\u1ec1 ki\u1ebfn th\u1ee9c chung, khoa h\u1ecdc, l\u1ecbch s\u1eed, c\u00f4ng ngh\u1ec7 v\u00e0 nhi\u1ec1u l\u0129nh v\u1ef1c kh\u00e1c.\n3. **H\u1ed7 tr\u1ee3 ng\u00f4n ng\u1eef**: D\u1ecbch thu\u1eadt, gi\u1ea3i th\u00edch t\u1eeb ng\u1eef v\u00e0 ng\u1eef ph\u00e1p.\n4. **L\u1eadp k\u1ebf ho\u1ea1ch**: Gi\u00fap b\u1ea1n t\u1ea1o danh s\u00e1ch ho\u1eb7c l\u1eadp k\u1ebf ho\u1ea1ch cho c\u00e1c ho\u1ea1t \u0111\u1ed9ng ho\u1eb7c d\u1ef1 \u00e1n.\n\nN\u1ebfu b\u1ea1n c\u00f3 y\u00eau c\u1ea7u c\u1ee5 th\u1ec3 n\u00e0o, h\u00e3y cho t\u00f4i bi\u1ebft v\u00e0 t\u00f4i s\u1ebd c\u1ed1 g\u1eafng h\u1ebft s\u1ee9c \u0111\u1ec3 gi\u00fap b\u1ea1n!",
+        "content_type": "str",
+        "model_provider_data": {
+          "id": "chatcmpl-D586J9B3RVOi0D72McWkwD9IsBBJy",
+          "system_fingerprint": "fp_1590f93f9d"
+        },
+        "model": "gpt-4o-mini",
+        "model_provider": "OpenAI",
+        "session_state": {},
+        "created_at": 1770115148,
+        "status": "COMPLETED",
+        "metrics": {
+          "input_tokens": 197,
+          "output_tokens": 168,
+          "total_tokens": 365,
+          "time_to_first_token": 0.006773910999982036,
+          "duration": 5.069647910999265
+        },
+        "messages": [
+          {
+            "id": "67c74d57-c8b5-4196-b1cf-43a622bc79c9",
+            "content": "- B\u1ea1n l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI th\u00f4ng minh v\u00e0 h\u1eefu \u00edch.\n- Khi c\u1ea7n t\u00ednh to\u00e1n, h\u00e3y S\u1eec D\u1ee4NG TOOL thay v\u00ec t\u1ef1 t\u00ednh.\n- Lu\u00f4n gi\u1ea3i th\u00edch r\u00f5 r\u00e0ng c\u00e1ch b\u1ea1n s\u1eed d\u1ee5ng tool.\n- Tr\u1ea3 l\u1eddi b\u1eb1ng ti\u1ebfng Vi\u1ec7t tr\u1eeb khi \u0111\u01b0\u1ee3c y\u00eau c\u1ea7u kh\u00e1c.\n<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1770115150
+          },
+          {
+            "id": "d1cfc811-6726-4363-a401-a95359bffb7d",
+            "content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1770115150
+          },
+          {
+            "id": "7e3ad920-287f-4e3a-8293-2b888ca4f77c",
+            "content": "Xin ch\u00e0o! T\u00f4i l\u00e0 m\u1ed9t tr\u1ee3 l\u00fd AI v\u00e0 t\u00f4i c\u00f3 th\u1ec3 gi\u00fap b\u1ea1n v\u1edbi nhi\u1ec1u nhi\u1ec7m v\u1ee5 kh\u00e1c nhau, ch\u1eb3ng h\u1ea1n nh\u01b0:\n\n1. **T\u00ednh to\u00e1n**: Th\u1ef1c hi\u1ec7n c\u00e1c ph\u00e9p to\u00e1n s\u1ed1 h\u1ecdc \u0111\u01a1n gi\u1ea3n ho\u1eb7c t\u00ednh t\u1ed5ng t\u1eeb 1 \u0111\u1ebfn n.\n2. **Cung c\u1ea5p th\u00f4ng tin**: Tr\u1ea3 l\u1eddi c\u00e1c c\u00e2u h\u1ecfi v\u1ec1 ki\u1ebfn th\u1ee9c chung, khoa h\u1ecdc, l\u1ecbch s\u1eed, c\u00f4ng ngh\u1ec7 v\u00e0 nhi\u1ec1u l\u0129nh v\u1ef1c kh\u00e1c.\n3. **H\u1ed7 tr\u1ee3 ng\u00f4n ng\u1eef**: D\u1ecbch thu\u1eadt, gi\u1ea3i th\u00edch t\u1eeb ng\u1eef v\u00e0 ng\u1eef ph\u00e1p.\n4. **L\u1eadp k\u1ebf ho\u1ea1ch**: Gi\u00fap b\u1ea1n t\u1ea1o danh s\u00e1ch ho\u1eb7c l\u1eadp k\u1ebf ho\u1ea1ch cho c\u00e1c ho\u1ea1t \u0111\u1ed9ng ho\u1eb7c d\u1ef1 \u00e1n.\n\nN\u1ebfu b\u1ea1n c\u00f3 y\u00eau c\u1ea7u c\u1ee5 th\u1ec3 n\u00e0o, h\u00e3y cho t\u00f4i bi\u1ebft v\u00e0 t\u00f4i s\u1ebd c\u1ed1 g\u1eafng h\u1ebft s\u1ee9c \u0111\u1ec3 gi\u00fap b\u1ea1n!",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "provider_data": {
+              "id": "chatcmpl-D586J9B3RVOi0D72McWkwD9IsBBJy",
+              "system_fingerprint": "fp_1590f93f9d"
+            },
+            "metrics": {
+              "input_tokens": 197,
+              "output_tokens": 168,
+              "total_tokens": 365
+            },
+            "created_at": 1770115150
+          }
+        ],
+        "tools": [],
+        "input": {
+          "input_content": "Xin ch\u00e0o b\u1ea1n c\u00f3 th\u1ec3 l\u00e0m \u0111\u01b0\u1ee3c g\u00ec"
+        }
+      }
+    ],
+    "summary": null,
+    "created_at": 1770111898,
+    "updated_at": 1770115155,
+    "session_type": "agent"
+  }
+]
